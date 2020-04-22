@@ -5,12 +5,14 @@
             1: {
                 id: 1,
                 username: "project_pro",
-                boardIds: [1, 3]
+                boardIds: [1, 3],
+                authoredCommentIds: [1, 2]
             },
             2: {
                 id: 2,
                 username: "party_planner",
-                boardIds: [2]
+                boardIds: [2],
+                authoredCommentIds: []
             }
         },
         boards: {
@@ -20,7 +22,8 @@
                 description: "Adding new functionality to our already amazing app",
                 background_image_url: "https://cdn.pixabay.com/photo/2016/12/01/18/17/mobile-phone-1875813_960_720.jpg",
                 private: true,
-                userId: 1
+                userId: 1,
+                listIds: [1, 3]
             },
             2: {
                 id: 2,
@@ -28,7 +31,8 @@
                 description: "My best friend is turning 30!",
                 background_image_url: "https://cdn.pixabay.com/photo/2014/06/30/11/40/birthday-cake-380178_960_720.jpg",
                 private: false,
-                userId: 2
+                userId: 2,
+                listIds: [2]
             },
             3: {
                 id: 3,
@@ -36,24 +40,28 @@
                 description: "",
                 background_image_url: "https://cdn.pixabay.com/photo/2020/04/19/23/27/switzerland-5065859_960_720.jpg",
                 private: true,
-                userId: 1
+                userId: 1,
+                listIds: []
             }
         },
         lists: {
             1: {
                 id: 1,
                 title: "Bugs",
-                boardId: 1
+                boardId: 1,
+                cardIds: [1, 3]
             },
             2: {
                 id: 2,
                 title: "Party supplies",
-                boardId: 2
+                boardId: 2,
+                cardIds: [2]
             },
             3: {
                 id: 3,
                 title: "Milestones",
-                boardId: 1
+                boardId: 1,
+                cardIds: []
             },
         },
         cards: {
@@ -62,27 +70,30 @@
                 title: "Translation issue",
                 description: "When translating to Spanish, tildes do not display",
                 dueDate: '2020-07-27T00:00:00.000Z',
-                listId: 1
+                listId: 1,
+                commentIds: []
             },
             2: {
                 id: 2,
-                title: "Piñata",
+                title: "Pinata",
                 description: "I know it's a 30th birthday but she LOVES these",
                 dueDate: '2020-06-14T00:00:00.000Z',
-                listId: 2
+                listId: 2,
+                commentIds: [1]
             },
             3: {
                 id: 3,
                 title: "Typo on sign-in page",
                 description: "",
                 dueDate: '2020-05-03T00:00:00.000Z',
-                listId: 1
+                listId: 1,
+                commentIds: [2]
             },
         },
         comments: {
             1: {
                 id: 1,
-                body: "I love the pinata idea! I can pick it up on Thursday.",
+                body: "I love the pinata idea! I can pick this up on Thursday.",
                 authorId: 1,
                 cardId: 2
             },
