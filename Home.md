@@ -1,3 +1,5 @@
 Welcome to the Meticulist wiki!
 
-[schema](https://github.com/tjmccabe/Meticulist/wiki/Database-Schema)
+Meticulist is an organizational hub inspired by and modeled after [Trello](https://trello.com/home).
+
+* [schema](https://github.com/tjmccabe/Meticulist/wiki/Database-Schema)
