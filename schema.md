@@ -1,7 +1,7 @@
 # Database Schema
 ## `users`
 
-| Column Name | Data Type | Details |
+| **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
@@ -17,7 +17,7 @@
 
 
 ## `boards`
-| Column Name | Data Type | Details |
+| **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
@@ -32,7 +32,7 @@
 * index on `[:title, :user_id], unique: true`
 
 ## `lists`
-| Column Name | Data Type | Details |
+| **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `board_id` | integer | not null, indexed, foreign key |
@@ -44,7 +44,7 @@
 
 
 ## `cards`
-| Column Name | Data Type | Details |
+| **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `list_id` | integer | not null, indexed, foreign key |
@@ -58,7 +58,7 @@
 
 
 ## `comments`
-| Column Name | Data Type | Details |
+| **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
