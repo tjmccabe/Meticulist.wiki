@@ -61,12 +61,12 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
+| `author_id` | integer | not null, indexed, foreign key |
 | `card_id` | integer | not null, indexed, foreign key |
 | `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `user_id` references `users`
+* `author_id` references `users`
 * `card_id` references `cards`
 * index on `user_id`
 * index on `card_id`
