@@ -4,7 +4,7 @@ Meticulist helps you organize and prioritize your projects. It is inspired by an
 
 # Meticulist Design Documents
 
-* MVP List
+* [MVP List](https://github.com/tjmccabe/Meticulist/wiki/mvp-list)
 * [Schema](https://github.com/tjmccabe/Meticulist/wiki/schema)
 * [Sample State](https://github.com/tjmccabe/Meticulist/wiki/sample-state)
 * [Frontend routes and components](https://github.com/tjmccabe/Meticulist/wiki/frontend-routes)
