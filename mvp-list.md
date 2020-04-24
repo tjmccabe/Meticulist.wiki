@@ -22,9 +22,9 @@ Meticulist, a [Trello](https://trello.com/) clone, is a productivity application
 * Users can move cards within a list or between lists
 
 ### 5. Sharing Boards (05/06/2020, 1 day)
-* Users can invite board collaborators via email or URL
-* New collaborators will have full access to linked board
-* Board creators can revoke invite access
+* Board creator (admin) can invite board members via email or URL
+* New members have full access to linked board
+* Board admin can revoke member access
 
 ### 6. Comments & Due Dates (05/07/2020, 1 days)
 * Users can post comments on cards
