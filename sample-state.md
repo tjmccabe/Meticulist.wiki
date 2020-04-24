@@ -111,8 +111,8 @@
     errors: {
         login: ["Incorrect username or password"],
         boardForm: ["You already have a board with that name"],
-        session: ["You do not have access to that page"]
+        session: ["Please log in to access to that page"]
     },
-    session: { currentUserId: 42 },
-    ui: { loading: true/false }
+    session: { currentUserId: 1 },
+    ui: { modal: true/false }
 }
