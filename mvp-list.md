@@ -1,5 +1,5 @@
 # MVP List
-Meticulist, a [Trello](https://trello.com/) clone, is a productivity application that uses a framework of boards, lists, and cards to give visual structure to projects and tasks.
+Meticulist, a [Trello](https://trello.com/) clone, is a productivity application that uses a framework of boards, lists, and cards to give easily-accessible visual structure to projects and tasks.
 
 ### 1. Hosting on Heroku (04/28/2020, 0.5 days)
 
