@@ -9,12 +9,22 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components after `NavBar`:
 * `/`
   * `Splash`
-  * Redirect to `/boards` if logged in
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/boards`
   * `BoardIndex`
-
-...to be continued
+    * `BoardIndexItem`
+  * `BoardForm`
+* `/boards/:boardId`
+  * `ListIndex`
+    * `ListIndexItem`
+      * `CardIndex`
+        * `CardIndexItem`
+      * `CardForm`
+  * `ListForm`
+* `/cards/:cardId`
+  * `CardShow`
+    * `CommentForm`
+    * `CommentIndex`
