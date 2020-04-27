@@ -114,5 +114,8 @@
         session: ["Please log in to access to that page"]
     },
     session: { currentUserId: 1 },
-    ui: { modal: true/false }
+    ui: {
+        modal: true/false,
+        boardOwner: true/false
+    }
 }
