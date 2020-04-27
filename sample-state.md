@@ -110,7 +110,7 @@
     },
     errors: {
         login: ["Incorrect username or password"],
-        boardForm: ["You already have a board with that name"],
+        boardForm: ["Title cannot be blank"],
         session: ["Please log in to access to that page"]
     },
     session: { currentUserId: 1 },
