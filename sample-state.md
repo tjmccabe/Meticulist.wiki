@@ -21,7 +21,6 @@
                 title: "New app feature",
                 description: "Adding new functionality to our already amazing app",
                 background_image_url: "https://cdn.pixabay.com/photo/2016/12/01/18/17/mobile-phone-1875813_960_720.jpg",
-                private: true,
                 adminId: 1,
                 memberIds: [5, 7, 8, 12],
                 listIds: [1, 3]
@@ -31,7 +30,6 @@
                 title: "Mindy's birthday planning",
                 description: "My best friend is turning 30!",
                 background_image_url: "https://cdn.pixabay.com/photo/2014/06/30/11/40/birthday-cake-380178_960_720.jpg",
-                private: false,
                 adminId: 2,
                 memberIds: [1],
                 listIds: [2]
@@ -41,7 +39,6 @@
                 title: "Hiring a new dev",
                 description: "",
                 background_image_url: "https://cdn.pixabay.com/photo/2020/04/19/23/27/switzerland-5065859_960_720.jpg",
-                private: true,
                 adminId: 1,
                 memberIds: [5, 8],
                 listIds: []
