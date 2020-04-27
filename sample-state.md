@@ -113,6 +113,6 @@
     session: { currentUserId: 1 },
     ui: {
         modal: true/false,
-        boardOwner: true/false
+        boardAdmin: true/false
     }
 }
