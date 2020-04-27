@@ -8,7 +8,7 @@ Meticulist, a [Trello](https://trello.com/) clone, is a productivity application
 * Users can use a demo login to bypass signup and try the site
 * Users cannot access the majority of features without logging in
 
-### 3. Boards (05/01/2020, 2 days)
+### 3. Boards (05/01/2020, 2 days) - CRUD
 * Users can create boards
 * Users can view an index of boards they have access to
 * Users can edit & delete existing boards that they administrate
