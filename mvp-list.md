@@ -13,7 +13,7 @@ Meticulist, a [Trello](https://trello.com/) clone, is a productivity application
 * Users can view an index of boards they have access to
 * Users can edit & delete existing boards that they administrate
 
-### 4. Lists & Cards (05/05/2020, 2 days)
+### 4. Lists & Cards (05/05/2020, 2 days) - CRUD
 * Users can create lists & cards
 * Users can view all of a board's lists & cards on that board's show page
 * Users can edit & delete existing lists & cards
