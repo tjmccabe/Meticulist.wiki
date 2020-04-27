@@ -22,8 +22,7 @@
 | `id` | integer | not null, primary key |
 | `admin_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
-| `description` | string | |
-| `background_image_url` | string | not null |
+| `description` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `admin_id` references `users`
@@ -47,7 +46,7 @@
 | `id` | integer | not null, primary key |
 | `list_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
-| `description` | string | |
+| `description` | text | |
 | `due_date` | datetime | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -61,7 +60,7 @@
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed, foreign key |
 | `card_id` | integer | not null, indexed, foreign key |
-| `body` | string | not null |
+| `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
