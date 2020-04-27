@@ -5,7 +5,7 @@
             1: {
                 id: 1,
                 username: "project_pro",
-                boardIds: [1, 3],
+                boardIds: [1, 2, 3],
                 authoredCommentIds: [1, 2]
             },
             2: {
