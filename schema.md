@@ -20,16 +20,15 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
-| `title` | string | not null, unique scoped to user |
+| `owner_id` | integer | not null, indexed, foreign key |
+| `title` | string | not null |
 | `description` | string | |
 | `background_image_url` | string | not null |
 | `private` | boolean | not null, default: true |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `user_id` references `users`
-* index on `user_id`
-* index on `[:title, :user_id], unique: true`
+* `owner_id` references `users`
+* index on `owner_id`
 
 ## `lists`
 | **Column Name** | **Data Type** | **Details** |
@@ -68,5 +67,18 @@
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
 * `card_id` references `cards`
-* index on `user_id`
+* index on `author_id`
 * index on `card_id`
+
+## `board_memberships`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | --------- | ------- |
+| `id` | integer | not null, primary key |
+| `board_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `board_id` references `boards`
+* `user_id` references `users`
+* index on `board_id`
+* index on `user_id`
