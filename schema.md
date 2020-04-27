@@ -20,14 +20,14 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `owner_id` | integer | not null, indexed, foreign key |
+| `admin_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
 | `description` | string | |
 | `background_image_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `owner_id` references `users`
-* index on `owner_id`
+* `admin_id` references `users`
+* index on `admin_id`
 
 ## `lists`
 | **Column Name** | **Data Type** | **Details** |
