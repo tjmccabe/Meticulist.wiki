@@ -24,7 +24,6 @@
 | `title` | string | not null |
 | `description` | string | |
 | `background_image_url` | string | not null |
-| `private` | boolean | not null, default: true |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `owner_id` references `users`
