@@ -21,7 +21,7 @@
 
 * `GET /api/boards/` - fetch all boards that current_user may access
 * `POST /api/boards/` - create board
-* `GET /api/boards/:id` - fetch board along with associated lists, cards, & owner/member info
+* `GET /api/boards/:id` - fetch board along with associated lists, cards, & admin/member info
 * `PATCH /api/boards/:id` - edit board
 * `DELETE /api/boards/:id` - delete board
 
