@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render components after `NavBar`:
 * `/boards`
   * `BoardIndex`
     * `BoardIndexItem`
-  * `BoardForm`
+    * `BoardForm`
 * `/boards/:boardId`
   * `BoardShow`
     * `ListIndex`
