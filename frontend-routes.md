@@ -23,9 +23,8 @@ The following routes, defined in `App`, will render components after `NavBar`:
       * `ListIndexItem`
         * `CardIndex`
           * `CardIndexItem`
+            * `CardShow`
+              * `CommentForm`
+              * `CommentIndex`
         * `CardForm`
     * `ListForm`
-* `/cards/:cardId`
-  * `CardShow`
-    * `CommentForm`
-    * `CommentIndex`
