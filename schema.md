@@ -23,6 +23,10 @@
 | `admin_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
 | `description` | text | |
+| `bgp_big_url` | text | |
+| `bgp_small_url` | text | |
+| `bgp_alt_text` | text | |
+| `list_order` | text | not null, default: "[]" |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `admin_id` references `users`
@@ -34,6 +38,7 @@
 | `id` | integer | not null, primary key |
 | `board_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
+| `card_order` | text | not null, default: "[]" |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `board_id` references `boards`
