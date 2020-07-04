@@ -4,15 +4,15 @@
         users: {
             1: {
                 id: 1,
+                email: "projpro@initech.com",
                 username: "project_pro",
-                boardIds: [1, 2, 3],
-                authoredCommentIds: [1, 2]
+                adminedBoardIds: [1, 2, 3]
             },
             2: {
                 id: 2,
+                email: "livelaughlove91@yahoo.com",
                 username: "party_planner",
-                boardIds: [2],
-                authoredCommentIds: []
+                adminedBoardIds: [2]
             }
         },
         boards: {
@@ -20,34 +20,34 @@
                 id: 1,
                 title: "New app feature",
                 description: "Adding new functionality to our already amazing app",
-                bgp_big_url: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
-                bgp_small_url: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
-                bgp_alt_text: "turned-on gray laptop computer",
+                bgpBigUrl: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
+                bgpSmallUrl: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
+                bgpAltText: "turned-on gray laptop computer",
                 adminId: 1,
                 memberIds: [5, 7, 8, 12],
-                listIds: [1, 3]
+                listOrder: [1, 3]
             },
             2: {
                 id: 2,
                 title: "Mindy's birthday planning",
                 description: "My best friend is turning 30!",
-                bgp_big_url: "https://images.unsplash.com/photo-1464692805480-a69dfaafdb0d?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
-                bgp_small_url: "https://images.unsplash.com/photo-1464692805480-a69dfaafdb0d?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
-                bgp_alt_text: "balloon in sky",
+                bgpBigUrl: "https://images.unsplash.com/photo-1464692805480-a69dfaafdb0d?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
+                bgpSmallUrl: "https://images.unsplash.com/photo-1464692805480-a69dfaafdb0d?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=400&fit=max&ixid=eyJhcHBfaWQiOjEzMTUxNH0",
+                bgpAltText: "balloon in sky",
                 adminId: 2,
                 memberIds: [1],
-                listIds: [2]
+                listOrder: [2]
             },
             3: {
                 id: 3,
                 title: "Hiring a new dev",
                 description: "",
-                bgp_big_url: "",
-                bgp_small_url: "",
-                bgp_alt_text: "",
+                bgpBigUrl: "",
+                bgpSmallUrl: "",
+                bgpAltText: "",
                 adminId: 1,
                 memberIds: [5, 8],
-                listIds: []
+                listOrder: []
             }
         },
         lists: {
@@ -55,19 +55,19 @@
                 id: 1,
                 title: "Bugs",
                 boardId: 1,
-                cardIds: [1, 3]
+                cardOrder: [1, 3]
             },
             2: {
                 id: 2,
                 title: "Party supplies",
                 boardId: 2,
-                cardIds: [2]
+                cardOrder: [2]
             },
             3: {
                 id: 3,
                 title: "Milestones",
                 boardId: 1,
-                cardIds: []
+                cardOrder: []
             },
         },
         cards: {
@@ -83,7 +83,7 @@
                 id: 2,
                 title: "Piñata",
                 description: "I know it's a 30th birthday but she LOVES these",
-                dueDate: '2020-06-14T00:00:00.000Z',
+                dueDate: null,
                 listId: 2,
                 commentIds: [1]
             },
@@ -91,7 +91,7 @@
                 id: 3,
                 title: "Typo on sign-in page",
                 description: "",
-                dueDate: '2020-05-03T00:00:00.000Z',
+                dueDate: '2020-06-14T00:00:00.000Z',
                 listId: 1,
                 commentIds: [2]
             },
@@ -101,25 +101,34 @@
                 id: 1,
                 body: "I love the pinata idea! I can pick this up on Thursday.",
                 authorId: 1,
-                cardId: 2
+                cardId: 2,
+                createdAt: "2020-07-02T18:50:52.827Z",
+                updatedAt: "2020-07-02T18:50:52.827Z"
             },
             2: {
                 id: 2,
                 body: "Uh-oh. I think this was my mistake. I'll get it fixed pronto.",
                 authorId: 1,
-                cardId: 3
+                cardId: 3,
+                createdAt: "2020-06-22T18:50:52.852Z",
+                updatedAt: "2020-07-01T12:42:17.231Z"
             },
         }
     },
     errors: {
         session: ["Incorrect username or password"],
         board: ["Title can't be blank"],
+        card: [],
+        comment: [],
+        image: [],
+        list: [],
     },
     session: { currentUserId: 42 },
     ui: {
-        loading: true/false,
-        modal: "newBoard",
         admin: true/false,
+        loading: true/false,
+        modal: ["cardShow", 3],
+        dropdown: "",
         images: [
             {
                 alt: "man riding motorcycle at the road during daytime",
