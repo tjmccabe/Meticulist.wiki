@@ -20,16 +20,16 @@ Meticulist, a [Trello](https://trello.com/) clone, is a productivity application
 * Users can move lists within a board
 * Users can move cards within a list or between lists
 
-### 5. Sharing Boards (05/06/2020, 1 day)
-* Board admin can invite board members via email or URL
-* New members have full access to linked board
-* Board admin can revoke member access
-
-### 6. Comments & Due Dates (05/07/2020, 1 days)
+### 5. Comments & Due Dates (05/06/2020, 1 days)
 * Users can post comments on cards
 * Users can view an index of all comments on a card
 * Commenters can edit & delete their existing comments
 * Users can set due dates on cards
-* Due dates indicate time relative to the set due date and change color when due
+* Due dates indicate time relative to the set due date and change color dynamically based on date
+
+### 6. Sharing Boards (05/07/2020, 1 day)
+* Board admin can invite board members via email
+* New members have access to linked board
+* Board admin can revoke member access
 
 ### 7. Production README (05/08/2020, 0.5 days)
