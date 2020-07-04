@@ -9,8 +9,7 @@
 ### `users`
 
 * `POST /api/users/` - user signup
-* `GET /api/users/:id` - fetch user info
-* `PATCH /api/users/:id` - edit user info
+* `DELETE /api/users/:id` - delete user
 
 ### `session`
 
@@ -19,9 +18,9 @@
 
 ### `boards`
 
-* `GET /api/boards/` - fetch all boards that current_user may access
+* `GET /api/boards/` - fetch list of all boards that current_user may access
 * `POST /api/boards/` - create board
-* `GET /api/boards/:id` - fetch board along with associated lists, cards, & admin/member info
+* `GET /api/boards/:id` - fetch board along with associated lists, cards, comments, & admin/member info
 * `PATCH /api/boards/:id` - edit board
 * `DELETE /api/boards/:id` - delete board
 
@@ -39,7 +38,6 @@
 
 ### `comments`
 
-* `GET /api/cards/:card_id/comments` - fetch all comments of a card
 * `POST /api/comments` - create comment
 * `PATCH /api/comments/:id` - edit comment
 * `DELETE /api/comments/:id` - delete comment
